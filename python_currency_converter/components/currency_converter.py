@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 def convert_currency():
-    api_key = os.getenv("API_KEY") # 🔑 Replace with your actual ExchangeRate-API key
+    api_key = os.getenv("API_KEY") 
 
     from_currency = input("Enter source currency code (e.g., INR, USD, EUR): ").upper()
     to_currency = input("Enter target currency code (e.g., USD, INR, GBP): ").upper()
@@ -26,4 +26,5 @@ def convert_currency():
         print(f"❌ Error: {e}")
 
 # Run the function
-convert_currency()
+if __name__ == "__main__":
+    convert_currency()
